@@ -1,0 +1,17 @@
+{
+  "name": "hr-management-api",
+  "version": "1.0.0",
+  "description": "Internal HR management system — employee records, payroll, and reports",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql": "^2.18.1",
+    "jsonwebtoken": "^9.0.0",
+    "body-parser": "^1.20.2",
+    "md5": "^2.3.0",
+    "cors": "^2.8.5"
+  }
+}
